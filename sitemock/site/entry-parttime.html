@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バイト・パート応募｜河内屋酒販</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page" style="padding-bottom:40px">
+
+  <header class="site-header">
+    <a class="brand" href="parttime.html">← バイト・パート応募</a>
+    <a href="parttime.html" style="font-size:20px;font-weight:700;padding:0 4px">×</a>
+  </header>
+
+  <section class="section tight">
+
+    <form data-simple-apply onsubmit="return false">
+      <div class="eyebrow">1画面で完結</div>
+      <h3 class="h-md" style="margin-bottom:14px">かんたん応募</h3>
+
+      <div class="field"><label>お名前</label><input type="text" name="name" placeholder="河内 花子"></div>
+      <div class="field"><label>電話番号</label><input type="tel" name="phone" placeholder="090-0000-0000"></div>
+      <div class="field">
+        <label>応募店舗</label>
+        <input type="text" name="store" data-store-field placeholder="店舗一覧から選択">
+        <span class="hint">店舗カードから遷移した場合は自動入力されます</span>
+      </div>
+      <div class="field">
+        <label>希望シフト</label>
+        <div class="chip-row">
+          <span class="chip on">平日 朝〜昼</span><span class="chip">平日 夕方</span><span class="chip">土日</span>
+        </div>
+      </div>
+      <div class="field">
+        <label>連絡がつきやすい時間</label>
+        <div class="chip-row">
+          <span class="chip">午前</span><span class="chip on">午後</span><span class="chip">夜</span>
+        </div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:8px">応募前の確認</div>
+      <p class="lead">・搬入・品出しで体力を使う時間帯があります<br>・土日祝は繁忙です</p>
+      <label class="check-row" style="margin-top:10px">
+        <input type="checkbox" required>
+        確認しました
+      </label>
+      <p class="hint" style="margin-top:12px">送信後、店舗から○営業日以内にお電話します。</p>
+
+      <button type="submit" class="btn btn-ac" style="margin-top:16px">応募する</button>
+    </form>
+
+    <div class="done-panel" data-done-panel>
+      <div class="mark">✓</div>
+      <h3 class="h-md">応募を受け付けました</h3>
+      <p class="lead">ご応募ありがとうございます。店舗担当者より○営業日以内にお電話します。</p>
+      <a class="btn btn-outline" style="margin-top:16px;display:inline-block;padding-left:20px;padding-right:20px" href="index.html">トップへ戻る</a>
+    </div>
+
+  </section>
+
+</div>
+<style>[data-done-panel]{display:none}[data-done-panel].on{display:block}</style>
+<script src="js/main.js"></script>
+</body>
+</html>

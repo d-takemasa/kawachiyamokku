@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正社員エントリー｜河内屋酒販</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page" style="padding-bottom:40px">
+
+  <header class="site-header">
+    <a class="brand" href="fulltime.html">← 正社員エントリー</a>
+    <a href="fulltime.html" style="font-size:20px;font-weight:700;padding:0 4px">×</a>
+  </header>
+
+  <section class="section tight" data-done-panel-wrap>
+
+    <div class="step-progress">
+      <span class="step-dot done" data-step-dot></span>
+      <span class="step-dot" data-step-dot></span>
+      <span class="step-dot" data-step-dot></span>
+      <span class="step-dot" data-step-dot></span>
+    </div>
+
+    <form onsubmit="return false">
+
+      <!-- STEP 1 -->
+      <div class="form-step on" data-form-step>
+        <div class="eyebrow">STEP 1 / 4</div>
+        <h3 class="h-md">基本情報</h3>
+        <div class="field-row">
+          <div class="field"><label>姓</label><input type="text" name="last_name" placeholder="河内"></div>
+          <div class="field"><label>名</label><input type="text" name="first_name" placeholder="太郎"></div>
+        </div>
+        <div class="field"><label>生年月日</label><input type="date" name="birthday"></div>
+        <div class="field"><label>メールアドレス</label><input type="email" name="email" placeholder="you@example.com"></div>
+        <div class="field"><label>電話番号</label><input type="tel" name="phone" placeholder="090-0000-0000"></div>
+        <div class="field">
+          <label>希望勤務地（複数選択可）</label>
+          <div class="chip-row">
+            <span class="chip on">東京</span><span class="chip">埼玉</span><span class="chip">千葉</span><span class="chip">神奈川</span>
+          </div>
+        </div>
+        <div class="form-nav"><button type="button" class="btn btn-nv" data-step-next>次へ</button></div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="form-step" data-form-step>
+        <div class="eyebrow">STEP 2 / 4</div>
+        <h3 class="h-md">職務経歴</h3>
+        <div class="field"><label>直近の勤務先・職種・期間</label><textarea name="career" placeholder="例）〇〇株式会社／販売職／2020年〜2023年"></textarea></div>
+        <div class="field"><label>これまでで一番成果を出した仕事</label><textarea name="achievement"></textarea></div>
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" data-step-prev>戻る</button>
+          <button type="button" class="btn btn-nv" data-step-next>次へ</button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="form-step" data-form-step>
+        <div class="eyebrow">STEP 3 / 4</div>
+        <h3 class="h-md">志望動機</h3>
+        <div class="field"><label>河内屋を選んだ理由（200字以上）</label><textarea name="motivation" style="min-height:96px"></textarea></div>
+        <div class="field"><label>体力を使う業務について、認識していること</label><textarea name="physical_ack"></textarea></div>
+        <p class="hint">※記述量を確保し、書類段階で見極められる設計にしています。</p>
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" data-step-prev>戻る</button>
+          <button type="button" class="btn btn-nv" data-step-next>確認画面へ</button>
+        </div>
+      </div>
+
+      <!-- STEP 4: confirm -->
+      <div class="form-step" data-form-step>
+        <div class="eyebrow">STEP 4 / 4</div>
+        <h3 class="h-md">入力内容の確認</h3>
+        <div class="confirm-box">
+          <div class="row"><span>お名前</span><span><span data-confirm="last_name"></span> <span data-confirm="first_name"></span></span></div>
+          <div class="row"><span>メール</span><span data-confirm="email"></span></div>
+          <div class="row"><span>電話番号</span><span data-confirm="phone"></span></div>
+          <div class="row"><span>志望動機</span><span data-confirm="motivation" style="max-width:220px;text-align:right"></span></div>
+        </div>
+        <p class="hint">内容に間違いがなければ送信してください。折り返しは書類選考の上、○営業日以内にご連絡します。</p>
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" data-step-prev>戻る</button>
+          <button type="button" class="btn btn-nv" data-form-submit>送信する</button>
+        </div>
+      </div>
+
+    </form>
+
+    <div class="done-panel" data-done-panel>
+      <div class="mark">✓</div>
+      <h3 class="h-md">エントリーを受け付けました</h3>
+      <p class="lead">ご応募ありがとうございます。書類選考の上、○営業日以内に担当者よりご連絡します。</p>
+      <a class="btn btn-outline" style="margin-top:16px;display:inline-block;padding-left:20px;padding-right:20px" href="index.html">トップへ戻る</a>
+    </div>
+
+  </section>
+
+</div>
+<style>[data-done-panel]{display:none}[data-done-panel].on{display:block}</style>
+<script src="js/main.js"></script>
+</body>
+</html>
